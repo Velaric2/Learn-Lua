@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lua Quest — Learn Lua from Zero to Hero</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Interactive Learning Platform</p>
+      <h1>Lua Quest</h1>
+      <p class="subtitle">Level up from beginner to advanced Lua with playful lessons, coding challenges, and achievements.</p>
+    </div>
+    <button id="resetProgress" class="ghost">Reset Progress</button>
+  </header>
+
+  <main class="layout">
+    <aside class="panel stats" aria-label="Learning progress">
+      <h2>Your Progress</h2>
+      <div class="stat-grid">
+        <article class="stat-card">
+          <span>XP</span>
+          <strong id="xpValue">0</strong>
+        </article>
+        <article class="stat-card">
+          <span>Rank</span>
+          <strong id="rankValue">Lua Novice</strong>
+        </article>
+        <article class="stat-card">
+          <span>Completed</span>
+          <strong id="completedValue">0 / 0</strong>
+        </article>
+      </div>
+      <div class="progress-wrap">
+        <label for="xpProgress">Journey to next rank</label>
+        <progress id="xpProgress" value="0" max="100"></progress>
+      </div>
+
+      <section>
+        <h3>Achievements</h3>
+        <ul id="achievementList" class="achievement-list"></ul>
+      </section>
+    </aside>
+
+    <section class="panel lessons" aria-label="Lua learning path">
+      <h2>Quest Path</h2>
+      <p class="hint">Each lesson adds new concepts and ends with a unique challenge. Complete lessons to earn XP and unlock higher ranks.</p>
+      <div id="lessonContainer" class="lesson-container"></div>
+    </section>
+  </main>
+
+  <template id="lessonTemplate">
+    <article class="lesson-card">
+      <header>
+        <div>
+          <p class="tag"></p>
+          <h3></h3>
+        </div>
+        <span class="xp"></span>
+      </header>
+      <p class="description"></p>
+      <div class="concept-box">
+        <h4>Learn</h4>
+        <ul class="concepts"></ul>
+      </div>
+      <div class="challenge-box">
+        <h4>Mini Challenge</h4>
+        <p class="challenge"></p>
+      </div>
+      <button class="complete-btn">Complete Lesson</button>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
